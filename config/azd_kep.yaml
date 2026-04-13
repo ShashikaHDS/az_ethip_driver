@@ -1,0 +1,10 @@
+azd_kep_node:
+  ros__parameters:
+    ip_address: "192.168.1.242"
+    status_rate: 20.0
+    joint_name: "az_motor_joint"
+    steps_per_revolution: 10000
+    default_speed: 1000
+    default_accel: 1000000
+    default_decel: 1000000
+    cmd_vel_mode: true

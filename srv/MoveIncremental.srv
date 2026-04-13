@@ -1,0 +1,9 @@
+int32 distance
+int32 speed
+int32 accel
+int32 decel
+bool blocking
+float64 timeout
+---
+bool success
+string message

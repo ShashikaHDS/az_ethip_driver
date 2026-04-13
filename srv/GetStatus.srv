@@ -1,0 +1,14 @@
+---
+bool success
+bool ready
+bool moving
+bool in_position
+bool alarm_active
+bool home_complete
+bool torque_limit
+int32 command_position
+int32 feedback_position
+int32 command_speed_hz
+int32 alarm_code
+float64 driver_temp
+float64 motor_temp
